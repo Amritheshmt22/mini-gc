@@ -1,0 +1,4 @@
+minigc
+*.o
+*.a
+tests/test_gc
